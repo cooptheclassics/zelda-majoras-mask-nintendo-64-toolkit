@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "zelda-majoras-mask-nintendo-64-toolkit",
+  "name": "The Legend of Zelda: Majora's Mask Co-op Kit",
+  "system": "Nintendo 64",
+  "edition": "USA v1.0",
+  "mode": "2-4 players complete the 3-day cycle together",
+  "requirements": "The Legend of Zelda: Majora's Mask USA v1.0 ROM, Nintendo 64 emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/zelda-majoras-mask-nintendo-64-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
